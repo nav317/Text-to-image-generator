@@ -13,9 +13,9 @@ A simple web application that generates images from text prompts using Stable Di
 
 ## Project structure
 
-├── app.py              # Main application code
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
+  ├── app.py              # Main application code
+  ├── requirements.txt    # Python dependencies
+  └── README.md           # This file
 
 
 ## Requirements
